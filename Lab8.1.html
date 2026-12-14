@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Background colour</title>
+</head>
+<body>
+	<h1>Change Background Colour</h1>
+
+	<button onclick="changeColor('Red')">Red</button>
+	<button onclick="changeColor('Blue')">Blue</button>
+    <button onclick="changeColor('Green')">Green</button>
+
+    <h3 id="result">Selected Colour:</h3>
+
+    <script>
+        function changeColor(color) {
+
+            document.body.style.backgroundColor = color;
+
+            document.getElementById("result").innerHTML =
+                "Selected Colour: " + color;
+
+        }
+    </script>
+
+</body>
+</html>
